@@ -1,0 +1,250 @@
+package com.pico.theelectricfactory.vibelab.content
+
+import com.pico.theelectricfactory.vibelab.R
+import com.pico.theelectricfactory.vibelab.settings.AppLanguage
+import com.pico.theelectricfactory.vibelab.settings.AppSettings
+
+/**
+ * The messages a fortune can carry. Each new fortune picks one at random.
+ *
+ * The text lives in `res/values/strings.xml` (English) and `res/values-zh-rCN/strings.xml` (Chinese),
+ * one `fortune_NNN` string each. Written in ordinary case; they are shown in capitals, converted where
+ * the fortune draws its message (`FortuneEntity.kt`) — which leaves Chinese untouched.
+ *
+ * **The string's name is the fortune's key.** A saved fortune keeps the name, not the text (see
+ * [SavedFortune]), so it reads in whatever language the app is in, and changes with it. Never rename
+ * or reuse a name; to retire a message, delete it — saved fortunes holding it fall back to the English
+ * text they also keep.
+ *
+ * To add one: the next `fortune_NNN` in both `strings.xml`, then here. Keep them short: the paper is
+ * about 15 cm wide, and a long message is shrunk to fit — past a point it gets hard to read (see
+ * `FortuneLabel`). After adding Chinese text, regenerate the Noto Sans SC subset in `res/font/` (see
+ * `VibeLabTheme.kt`), or new characters draw as boxes.
+ */
+internal val FORTUNE_MESSAGES =
+    listOf(
+        R.string.fortune_001,
+        R.string.fortune_002,
+        R.string.fortune_003,
+        R.string.fortune_004,
+        R.string.fortune_005,
+        R.string.fortune_006,
+        R.string.fortune_007,
+        R.string.fortune_008,
+        R.string.fortune_009,
+        R.string.fortune_010,
+        R.string.fortune_011,
+        R.string.fortune_012,
+        R.string.fortune_013,
+        R.string.fortune_014,
+        R.string.fortune_015,
+        R.string.fortune_016,
+        R.string.fortune_017,
+        R.string.fortune_018,
+        R.string.fortune_019,
+        R.string.fortune_020,
+        R.string.fortune_021,
+        R.string.fortune_022,
+        R.string.fortune_023,
+        R.string.fortune_024,
+        R.string.fortune_025,
+        R.string.fortune_026,
+        R.string.fortune_027,
+        R.string.fortune_028,
+        R.string.fortune_029,
+        R.string.fortune_030,
+        R.string.fortune_031,
+        R.string.fortune_032,
+        R.string.fortune_033,
+        R.string.fortune_034,
+        R.string.fortune_035,
+        R.string.fortune_036,
+        R.string.fortune_037,
+        R.string.fortune_038,
+        R.string.fortune_039,
+        R.string.fortune_040,
+        R.string.fortune_041,
+        R.string.fortune_042,
+        R.string.fortune_043,
+        R.string.fortune_044,
+        R.string.fortune_045,
+        R.string.fortune_046,
+        R.string.fortune_047,
+        R.string.fortune_048,
+        R.string.fortune_049,
+        R.string.fortune_050,
+        R.string.fortune_051,
+        R.string.fortune_052,
+        R.string.fortune_053,
+        R.string.fortune_054,
+        R.string.fortune_055,
+        R.string.fortune_056,
+        R.string.fortune_057,
+        R.string.fortune_058,
+        R.string.fortune_059,
+        R.string.fortune_060,
+        R.string.fortune_061,
+        R.string.fortune_062,
+        R.string.fortune_063,
+        R.string.fortune_064,
+        R.string.fortune_065,
+        R.string.fortune_066,
+        R.string.fortune_067,
+        R.string.fortune_068,
+        R.string.fortune_069,
+        R.string.fortune_070,
+        R.string.fortune_071,
+        R.string.fortune_072,
+        R.string.fortune_073,
+        R.string.fortune_074,
+        R.string.fortune_075,
+        R.string.fortune_076,
+        R.string.fortune_077,
+        R.string.fortune_078,
+        R.string.fortune_079,
+        R.string.fortune_080,
+        R.string.fortune_081,
+        R.string.fortune_082,
+        R.string.fortune_083,
+        R.string.fortune_084,
+        R.string.fortune_085,
+        R.string.fortune_086,
+        R.string.fortune_087,
+        R.string.fortune_088,
+        R.string.fortune_089,
+        R.string.fortune_090,
+        R.string.fortune_091,
+        R.string.fortune_092,
+        R.string.fortune_093,
+        R.string.fortune_094,
+        R.string.fortune_095,
+        R.string.fortune_096,
+        R.string.fortune_097,
+        R.string.fortune_098,
+        R.string.fortune_099,
+        R.string.fortune_100,
+        R.string.fortune_101,
+        R.string.fortune_102,
+        R.string.fortune_103,
+        R.string.fortune_104,
+        R.string.fortune_105,
+        R.string.fortune_106,
+        R.string.fortune_107,
+        R.string.fortune_108,
+        R.string.fortune_109,
+        R.string.fortune_110,
+        R.string.fortune_111,
+        R.string.fortune_112,
+        R.string.fortune_113,
+        R.string.fortune_114,
+        R.string.fortune_115,
+        R.string.fortune_116,
+        R.string.fortune_117,
+        R.string.fortune_118,
+        R.string.fortune_119,
+        R.string.fortune_120,
+        R.string.fortune_121,
+        R.string.fortune_122,
+        R.string.fortune_123,
+        R.string.fortune_124,
+        R.string.fortune_125,
+        R.string.fortune_126,
+        R.string.fortune_127,
+        R.string.fortune_128,
+        R.string.fortune_129,
+        R.string.fortune_130,
+        R.string.fortune_131,
+        R.string.fortune_132,
+        R.string.fortune_133,
+        R.string.fortune_134,
+        R.string.fortune_135,
+        R.string.fortune_136,
+        R.string.fortune_137,
+        R.string.fortune_138,
+        R.string.fortune_139,
+        R.string.fortune_140,
+        R.string.fortune_141,
+        R.string.fortune_142,
+        R.string.fortune_143,
+        R.string.fortune_144,
+        R.string.fortune_145,
+        R.string.fortune_146,
+        R.string.fortune_147,
+        R.string.fortune_148,
+        R.string.fortune_149,
+        R.string.fortune_150,
+        R.string.fortune_151,
+        R.string.fortune_152,
+        R.string.fortune_153,
+        R.string.fortune_154,
+        R.string.fortune_155,
+        R.string.fortune_156,
+        R.string.fortune_157,
+        R.string.fortune_158,
+        R.string.fortune_159,
+        R.string.fortune_160,
+        R.string.fortune_161,
+        R.string.fortune_162,
+        R.string.fortune_163,
+        R.string.fortune_164,
+        R.string.fortune_165,
+        R.string.fortune_166,
+        R.string.fortune_167,
+        R.string.fortune_168,
+        R.string.fortune_169,
+        R.string.fortune_170,
+        R.string.fortune_171,
+        R.string.fortune_172,
+        R.string.fortune_173,
+        R.string.fortune_174,
+        R.string.fortune_175,
+        R.string.fortune_176,
+        R.string.fortune_177,
+        R.string.fortune_178,
+        R.string.fortune_179,
+        R.string.fortune_180,
+        R.string.fortune_181,
+        R.string.fortune_182,
+        R.string.fortune_183,
+        R.string.fortune_184,
+        R.string.fortune_185,
+        R.string.fortune_186,
+        R.string.fortune_187,
+        R.string.fortune_188,
+        R.string.fortune_189,
+        R.string.fortune_190,
+        R.string.fortune_191,
+        R.string.fortune_192,
+        R.string.fortune_193,
+        R.string.fortune_194,
+        R.string.fortune_195,
+        R.string.fortune_196,
+        R.string.fortune_197,
+        R.string.fortune_198,
+        R.string.fortune_199,
+        R.string.fortune_200,
+    )
+
+/** Every message's key — its string's name — in list order. */
+internal val FORTUNE_MESSAGE_KEYS: List<String> by lazy { FORTUNE_MESSAGES.map(::fortuneMessageKey) }
+
+/**
+ * The message under [key] in the current language, or [fallback] — the English text saved alongside —
+ * if no message has that key any more. Reading it from a composable recomposes on a language change.
+ */
+internal fun fortuneMessageText(key: String?, fallback: String): String {
+    val id = key?.let { messageIdsByKey[it] } ?: return fallback
+    return AppSettings.resources.getString(id)
+}
+
+/** The English text of the message under [key], kept beside the key in the store. */
+internal fun englishFortuneMessage(key: String): String? =
+    messageIdsByKey[key]?.let { AppSettings.resources(AppLanguage.English).getString(it) }
+
+/** A string's name ("fortune_042") from its id. Ids change between builds; names do not. */
+private fun fortuneMessageKey(id: Int): String =
+    AppSettings.resources(AppLanguage.English).getResourceEntryName(id)
+
+private val messageIdsByKey: Map<String, Int> by lazy {
+    FORTUNE_MESSAGES.associateBy { fortuneMessageKey(it) }
+}

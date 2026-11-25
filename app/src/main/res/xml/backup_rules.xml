@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Auto Backup rules (Android 11 and lower). The defaults apply: nothing is included or excluded. -->
+<full-backup-content />

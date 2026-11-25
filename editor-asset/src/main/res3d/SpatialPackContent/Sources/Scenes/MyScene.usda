@@ -1,0 +1,845 @@
+#usda 1.0
+(
+    customLayerData = {
+        string Copyright = "Copyright 2022 - 2024 PICO. All rights reserved."
+        string RuntimeVersion = "Runtime V6.1.0.0.rls.25"
+        string Version = "Spatial Editor V6.1.7"
+    }
+    defaultPrim = "Root"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "Root"
+{
+    reorder nameChildren = ["Cookie", "SpotLight", "SpotLight_1", "SpotLight_2", "plate", "FortuneAvailableParticles", "BurnPaperMaterialHolder", "Candle_1", "Candle_2", "Candle_3", "Candle_3_Mid", "Candle_3_Small", "Lantern_A", "Lantern_B", "Lantern_A_1", "Lantern_B_1"]
+    quatf xformOp:orient = (1, 0, 0, 0) (
+        customData = {
+            float3 euler = (0, 0, 0)
+        }
+    )
+    float3 xformOp:scale = (1, 1, 1)
+    float3 xformOp:translate = (0, 0, 0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+    def "Cookie" (
+        prepend references = @../cookie.usdc@
+    )
+    {
+        reorder nameChildren = ["FortuneCookie", "_materials", "env_light"]
+        quatf xformOp:orient = (-0.47941446, 0.479249, 0.51993704, 0.51975733) (
+            customData = {
+                float3 euler = (-89.9802, -454.644, 0)
+            }
+        )
+        float3 xformOp:scale = (0.336, 0.336, 0.336)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "_materials"
+        {
+            over "material0_usd"
+            {
+                over "Principled_BSDF"
+                {
+                    color3f inputs:diffuseColor = (1.0000042, 1, 0.9999956) (
+                        colorSpace = "lin_srgb"
+                    )
+                    color3f inputs:diffuseColor.connect = </Root/Cookie/_materials/material0_usd/Image_Texture.outputs:rgb>
+                    float inputs:diffuseOpacity = 1
+                    float inputs:metallic = 0.3
+                    float inputs:metallic.connect = None
+                    float3 inputs:normal.connect = None
+                    float inputs:normalScale = 1
+                    float inputs:roughness = 0.988398
+                    float inputs:roughness.connect = None
+                }
+
+                over "Image_Texture"
+                {
+                    float4 inputs:fallback = (0.5, 0.5, 0.5, 1)
+                    asset inputs:file = @../textures/cookie2_color.jpg@
+                    custom float spatial:AnisotropyLevel = 1
+                    custom int spatial:Col = 1
+                    custom float spatial:CompressionQuality = 60
+                    custom token spatial:CubeMapMode = "Auto"
+                    custom bool spatial:GenerateMipmap = 1
+                    custom token spatial:MaxSize = "MaxSize_1024"
+                    custom token spatial:MipmapFilter = "Mitchell"
+                    custom token spatial:MipmapMode = "Default"
+                    custom token spatial:ResizeFilter = "Mitchell"
+                    custom int spatial:Row = 1
+                    custom token spatial:SourceColorSpace = "srgb_texture"
+                    custom token spatial:TargetColorSpace = "srgb_displayp3"
+                    custom token spatial:TextureFilterMode = "LINEAR_MIPMAP_NEAREST"
+                    custom token spatial:TextureFormat = "RGBA_ASTC_6x6"
+                    custom token spatial:TextureShape = "Texture2D"
+                    custom token spatial:TextureType = "Default"
+                    custom bool spatial:YFlip = 0
+                }
+            }
+        }
+
+        over "env_light"
+        {
+            token visibility = "inherited"
+        }
+    }
+
+    def Xform "SpotLight"
+    {
+        token visibility = "inherited"
+        quatf xformOp:orient = (0.9848077, 0, 0.17364831, 0) (
+            customData = {
+                float3 euler = (0, 20.000015, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0.5, -0.231, 3)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def SpatialComponent "SpotLightComponent"
+        {
+            float falloffExponent = 1.5
+            uniform token info:id = "SpotLightComponent"
+            uint64 info:typeId = 2546492886525202599
+            float intensity = 2000
+        }
+    }
+
+    def Xform "SpotLight_1"
+    {
+        token visibility = "inherited"
+        quatf xformOp:orient = (0.9848077, 0, -0.17364831, 0) (
+            customData = {
+                float3 euler = (0, -20, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (-1, 0, 3)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def SpatialComponent "SpotLightComponent"
+        {
+            bool castsShadowEnabled = 0
+            color4f color = (0.3697261, 0, 0.57830167, 1)
+            float falloffExponent = 1.5
+            uniform token info:id = "SpotLightComponent"
+            uint64 info:typeId = 2546492886525202599
+            float intensity = 1500
+            float outerAngleInDegrees = 59.996
+        }
+    }
+
+    def Xform "SpotLight_2"
+    {
+        token visibility = "inherited"
+        quatf xformOp:orient = (0.98477024, 0.008593963, -0.17364165, 0.0015153476) (
+            customData = {
+                float3 euler = (1, -20, -8e-9)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (-1, -1, 3)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def SpatialComponent "SpotLightComponent"
+        {
+            float falloffExponent = 1.5
+            uniform token info:id = "SpotLightComponent"
+            uint64 info:typeId = 2546492886525202599
+            float intensity = 4000
+        }
+    }
+
+    def "plate" (
+        prepend references = @../plate.usdc@
+    )
+    {
+        quatf xformOp:orient = (0.8072636, -0.51894075, 0.16204728, 0.22970997) (
+            customData = {
+                float3 euler = (-65.824, 3.25, 29.664)
+            }
+        )
+        float3 xformOp:scale = (1.5, 1.5, 1.5)
+        float3 xformOp:translate = (-0.0045481743, -0.09730434, -0.051317472)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "_materials"
+        {
+            over "Plate_mat4"
+            {
+                over "Principled_BSDF"
+                {
+                    color3f inputs:emissiveColor = (6.4318976, 6.4318886, 6.431869) (
+                        colorSpace = "lin_srgb"
+                    )
+                    color3f inputs:emissiveColor.connect = </Root/plate/_materials/Plate_mat4/emissiveColor.outputs:rgb>
+                    float inputs:emissiveIntensity = -1.5450466
+                    float inputs:metallic = 1
+                    float inputs:metallic.connect = None
+                    float3 inputs:normal.connect = None
+                    float inputs:normalScale = 1
+                    float inputs:roughness = 0.5527864
+                    float inputs:roughness.connect = None
+                }
+
+                def Shader "emissiveColor"
+                {
+                    uniform token info:id = "UsdUVTexture"
+                    asset inputs:file = @../textures/plate_mat4.jpg@
+                    token inputs:sourceColorSpace = "sRGB"
+                    token inputs:wrapS = "repeat"
+                    token inputs:wrapT = "repeat"
+                    float3 outputs:rgb
+                    custom float spatial:AnisotropyLevel = 1
+                    custom int spatial:Col = 1
+                    custom float spatial:CompressionQuality = 60
+                    custom token spatial:CubeMapMode = "Auto"
+                    custom bool spatial:GenerateMipmap = 1
+                    custom token spatial:MaxSize = "MaxSize_4096"
+                    custom token spatial:MipmapFilter = "Mitchell"
+                    custom token spatial:MipmapMode = "Default"
+                    custom token spatial:ResizeFilter = "Mitchell"
+                    custom int spatial:Row = 1
+                    custom token spatial:SourceColorSpace = "srgb_texture"
+                    custom token spatial:TargetColorSpace = "srgb_displayp3"
+                    custom token spatial:TextureFilterMode = "LINEAR_MIPMAP_NEAREST"
+                    custom token spatial:TextureFormat = "RGBA_ASTC_6x6"
+                    custom token spatial:TextureShape = "Texture2D"
+                    custom token spatial:TextureType = "Default"
+                    custom bool spatial:YFlip = 0
+                }
+            }
+        }
+    }
+
+    def Xform "FortuneAvailableParticles"
+    {
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, -0.032909147, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def SpatialComponent "ParticleComponent"
+        {
+            bool autoplay = 1
+            uniform token info:id = "ParticleComponent"
+            uint64 info:typeId = 8238080634362682461
+
+            def SpatialStruct "main"
+            {
+                uint64 info:typeId = 14317711541678688046
+                int maxParticles = 500
+
+                def SpatialStruct "material"
+                {
+                    token blendingMode = "ADD"
+                    token colorMode = "MULTIPLY"
+                    uint64 info:typeId = 2260151539714121966
+                }
+
+                def SpatialStruct "basic"
+                {
+                    uint64 info:typeId = 12399279384548294716
+
+                    def SpatialStruct "startColor"
+                    {
+                        uint64 info:typeId = 17307896503958113856
+                        color4f range = (1, 0.7193408, 0, 1)
+                        token type = "RANDOM"
+                        color4f value = (1, 0.44116884, 0, 1)
+                    }
+
+                    def SpatialStruct "startSize"
+                    {
+                        uint64 info:typeId = 8541522365040381580
+                        float range = 0.01
+                        token type = "VARIANT"
+                        float value = 0.005
+                    }
+
+                    def SpatialStruct "startSpeed"
+                    {
+                        uint64 info:typeId = 8541522365040381580
+                        float range = 0.015
+                        token type = "VARIANT"
+                        float value = 0.005
+                    }
+
+                    def SpatialStruct "lifetime"
+                    {
+                        uint64 info:typeId = 8541522365040381580
+                        float range = 4
+                        token type = "VARIANT"
+                        float value = 2
+                    }
+
+                    def SpatialStruct "mass"
+                    {
+                        uint64 info:typeId = 8541522365040381580
+                        float range = 2
+                        token type = "CONSTANT"
+                        float value = 2
+                    }
+                }
+
+                def SpatialStruct "emission"
+                {
+                    float burstInterval = 1
+                    float burstTime = 1
+                    bool emitting = 1
+                    uint64 info:typeId = 14544117792911128229
+                    bool loop = 1
+
+                    def SpatialStruct "emissionDuration"
+                    {
+                        uint64 info:typeId = 7312890686305071880
+                        float range = 4
+                        token type = "CONSTANT"
+                        float value = 1
+                    }
+
+                    def SpatialStruct "birthRate"
+                    {
+                        uint64 info:typeId = 8541522365040381580
+                        float value = 1000
+                    }
+
+                    def SpatialStruct "burstCount"
+                    {
+                        uint64 info:typeId = 6167629100218338813
+                        int value = 100
+                    }
+                }
+
+                def SpatialStruct "shape"
+                {
+                    token birthLocation = "SURFACE"
+                    uint64 info:typeId = 289016186091072331
+                    token shape = "SPHERE"
+                    float3 size = (0.1, 0.1, 0.1)
+                    float spreadingAngle = 30
+                }
+
+                def SpatialStruct "rotation"
+                {
+                    uint64 info:typeId = 12809088225558407444
+
+                    def SpatialStruct "angularSpeed"
+                    {
+                        uint64 info:typeId = 8541522365040381580
+                        float value = 0
+                    }
+                }
+
+                def SpatialStruct "collision"
+                {
+                    uint64 info:typeId = 1889886362879287278
+
+                    def SpatialStruct "planes0"
+                    {
+                        uint64 info:typeId = 14678668494774271056
+                        float3 normal = (0, 1, 0)
+                        float3 position = (0, 0, 0)
+
+                        def SpatialStruct "dampen"
+                        {
+                            uint64 info:typeId = 7312890686305071880
+                            float range = 0
+                            token type = "CONSTANT"
+                            float value = 0
+                        }
+
+                        def SpatialStruct "bounce"
+                        {
+                            uint64 info:typeId = 7312890686305071880
+                            float range = 1
+                            token type = "CONSTANT"
+                            float value = 1
+                        }
+                    }
+                }
+
+                def SpatialStruct "sizeCurve"
+                {
+                    uint64 info:typeId = 12950472852612078270
+                    bool modifierEnabled = 0
+                    bool separateAxes = 0
+
+                    def SpatialStruct "x"
+                    {
+                        uint64 info:typeId = 8541522365040381580
+                        float range = 0.001
+                        token type = "VARIANT"
+                        float value = 2
+                    }
+
+                    def SpatialStruct "y"
+                    {
+                        uint64 info:typeId = 8541522365040381580
+                        float range = 0.001
+                        token type = "VARIANT"
+                    }
+
+                    def SpatialStruct "z"
+                    {
+                        uint64 info:typeId = 8541522365040381580
+                        float range = 0.001
+                        token type = "VARIANT"
+                    }
+                }
+
+                def SpatialStruct "colorGradient"
+                {
+                    uint64 info:typeId = 5228354564558978601
+                    bool modifierEnabled = 0
+
+                    def SpatialStruct "color"
+                    {
+                        uint64 info:typeId = 17307896503958113856
+                        token type = "GRADIENT"
+
+                        def SpatialStruct "gradient"
+                        {
+                            uint64 info:typeId = 16076115332520085486
+
+                            def SpatialStruct "colorKeys0"
+                            {
+                                uint64 info:typeId = 13026431045207930091
+                                float time = 0
+                                float3 value = (1, 1, 1)
+                            }
+
+                            def SpatialStruct "colorKeys1"
+                            {
+                                uint64 info:typeId = 13026431045207930091
+                                float time = 1
+                                float3 value = (1, 1, 1)
+                            }
+
+                            def SpatialStruct "alphaKeys0"
+                            {
+                                uint64 info:typeId = 15367478023624661900
+                                float time = 0
+                                float value = 1
+                            }
+
+                            def SpatialStruct "alphaKeys1"
+                            {
+                                uint64 info:typeId = 15367478023624661900
+                                float time = 1
+                                float value = 1
+                            }
+                        }
+                    }
+                }
+
+                def SpatialStruct "splinePath"
+                {
+                    uint64 info:typeId = 10037664398847086560
+                    string splineResource = ""
+                }
+
+                def SpatialStruct "customMaterial"
+                {
+                    uint64 info:typeId = 729712756366259562
+                    rel resource = None
+                }
+
+                def SpatialStruct "trailCustomMaterial"
+                {
+                    uint64 info:typeId = 729712756366259562
+                    rel resource = None
+                }
+            }
+
+            def SpatialStruct "sub"
+            {
+                uint64 info:typeId = 14317711541678688046
+
+                def SpatialStruct "collision"
+                {
+                    uint64 info:typeId = 1889886362879287278
+
+                    def SpatialStruct "planes0"
+                    {
+                        uint64 info:typeId = 14678668494774271056
+                        float3 normal = (0, 1, 0)
+                        float3 position = (0, 0, 0)
+
+                        def SpatialStruct "dampen"
+                        {
+                            uint64 info:typeId = 7312890686305071880
+                            float range = 0
+                            token type = "CONSTANT"
+                            float value = 0
+                        }
+
+                        def SpatialStruct "bounce"
+                        {
+                            uint64 info:typeId = 7312890686305071880
+                            float range = 1
+                            token type = "CONSTANT"
+                            float value = 1
+                        }
+                    }
+                }
+
+                def SpatialStruct "colorGradient"
+                {
+                    uint64 info:typeId = 5228354564558978601
+
+                    def SpatialStruct "color"
+                    {
+                        uint64 info:typeId = 17307896503958113856
+                        token type = "GRADIENT"
+
+                        def SpatialStruct "gradient"
+                        {
+                            uint64 info:typeId = 16076115332520085486
+
+                            def SpatialStruct "colorKeys0"
+                            {
+                                uint64 info:typeId = 13026431045207930091
+                                float time = 0
+                                float3 value = (1, 1, 1)
+                            }
+
+                            def SpatialStruct "colorKeys1"
+                            {
+                                uint64 info:typeId = 13026431045207930091
+                                float time = 1
+                                float3 value = (1, 1, 1)
+                            }
+
+                            def SpatialStruct "alphaKeys0"
+                            {
+                                uint64 info:typeId = 15367478023624661900
+                                float time = 0
+                                float value = 1
+                            }
+
+                            def SpatialStruct "alphaKeys1"
+                            {
+                                uint64 info:typeId = 15367478023624661900
+                                float time = 1
+                                float value = 1
+                            }
+                        }
+                    }
+                }
+
+                def SpatialStruct "splinePath"
+                {
+                    uint64 info:typeId = 10037664398847086560
+                    string splineResource = ""
+                }
+
+                def SpatialStruct "customMaterial"
+                {
+                    uint64 info:typeId = 729712756366259562
+                    rel resource = None
+                }
+
+                def SpatialStruct "trailCustomMaterial"
+                {
+                    uint64 info:typeId = 729712756366259562
+                    rel resource = None
+                }
+            }
+        }
+    }
+
+    def Plane "BurnPaperMaterialHolder" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        uniform token axis = "Y"
+        custom double cornerRadius = 0
+        float3[] extent = [(-0.05, 0, -0.05), (0.05, 0, 0.05)]
+        double length = 0.10000000149011612
+        rel material:binding = </Root/BurnPaperMaterialHolder/DefaultMaterial> (
+            bindMaterialAs = "weakerThanDescendants"
+        )
+        double width = 0.10000000149011612
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, -0.5, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def Material "DefaultMaterial" (
+            customData = {
+                bool applyToneMapping = 1
+                string blendingMode = "MASKED"
+                string cullingMode = "NONE"
+                bool depthTest = 1
+                bool depthWrite = 1
+                string materialType = "SHADER_GRAPH"
+                float opacityThreshold = 0.5
+                string shaderGraphGuid = "dcac3268-fdca-4c43-9745-9f1b8aaf59a2"
+            }
+        )
+        {
+            float inputs:Burn = 0.5
+            asset inputs:PaperTexture = @../textures/fortune_paper.jpg@
+            token outputs:mtlx:surface.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/PreviewSurface.outputs:out>
+            token outputs:spatial:vertex
+            float2 ui:nodegraph:subgraphOutputs:pos = (377.25, 102.75)
+
+            def Shader "UV"
+            {
+                uniform token info:id = "ND_texcoord_vector2"
+                float2 outputs:out
+            }
+
+            def Shader "UVSplit"
+            {
+                uniform token info:id = "ND_separate2_vector2"
+                float2 inputs:in.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/UV.outputs:out>
+                float outputs:outx
+                float outputs:outy
+            }
+
+            def Shader "NoiseUV"
+            {
+                uniform token info:id = "ND_multiply_vector2"
+                float2 inputs:in1.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/UV.outputs:out>
+                float2 inputs:in2 = (11, 4)
+                float2 outputs:out
+            }
+
+            def Shader "Noise"
+            {
+                uniform token info:id = "ND_noise2d_float"
+                float inputs:amplitude = 0.1
+                float inputs:pivot = 0
+                float2 inputs:texcoord.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/NoiseUV.outputs:out>
+                float outputs:out
+            }
+
+            def Shader "Front"
+            {
+                uniform token info:id = "ND_add_float"
+                float inputs:in1.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/UVSplit.outputs:outx>
+                float inputs:in2.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/Noise.outputs:out>
+                float outputs:out
+            }
+
+            def Shader "Distance"
+            {
+                uniform token info:id = "ND_subtract_float"
+                float inputs:in1.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/Front.outputs:out>
+                float inputs:in2.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial.inputs:Burn>
+                float outputs:out
+            }
+
+            def Shader "CutScaled"
+            {
+                uniform token info:id = "ND_multiply_float"
+                float inputs:in1.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/Distance.outputs:out>
+                float inputs:in2 = 200
+                float outputs:out
+            }
+
+            def Shader "CutShifted"
+            {
+                uniform token info:id = "ND_add_float"
+                float inputs:in1.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/CutScaled.outputs:out>
+                float inputs:in2 = 0.5
+                float outputs:out
+            }
+
+            def Shader "Opacity"
+            {
+                uniform token info:id = "ND_clamp_float"
+                float inputs:high = 1
+                float inputs:in.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/CutShifted.outputs:out>
+                float inputs:low = 0
+                float outputs:out
+            }
+
+            def Shader "CharRamp"
+            {
+                uniform token info:id = "ND_smoothstep_float"
+                float inputs:high = 0.12
+                float inputs:in.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/Distance.outputs:out>
+                float inputs:low = 0
+                float outputs:out
+            }
+
+            def Shader "EmberRamp"
+            {
+                uniform token info:id = "ND_smoothstep_float"
+                float inputs:high = 0.035
+                float inputs:in.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/Distance.outputs:out>
+                float inputs:low = 0
+                float outputs:out
+            }
+
+            def Shader "PaperImage"
+            {
+                uniform token info:id = "ND_image_color3"
+                asset inputs:file.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial.inputs:PaperTexture>
+                float2 inputs:texcoord.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/UV.outputs:out>
+                color3f outputs:out
+            }
+
+            def Shader "PaperTint"
+            {
+                uniform token info:id = "ND_multiply_color3"
+                color3f inputs:in1.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/PaperImage.outputs:out>
+                color3f inputs:in2 = (0.8, 0.67, 0.47)
+                color3f outputs:out
+            }
+
+            def Shader "Charred"
+            {
+                uniform token info:id = "ND_mix_color3"
+                color3f inputs:bg = (0.03, 0.012, 0.005)
+                color3f inputs:fg.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/PaperTint.outputs:out>
+                float inputs:mix.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/CharRamp.outputs:out>
+                color3f outputs:out
+            }
+
+            def Shader "EmberGlow"
+            {
+                uniform token info:id = "ND_mix_color3"
+                color3f inputs:bg = (2.2, 0.45, 0.04)
+                color3f inputs:fg = (0, 0, 0)
+                float inputs:mix.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/EmberRamp.outputs:out>
+                color3f outputs:out
+            }
+
+            def Shader "PreviewSurface"
+            {
+                uniform token info:id = "ND_UsdPreviewSurface_surfaceshader"
+                color3f inputs:diffuseColor.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/Charred.outputs:out>
+                color3f inputs:emissiveColor.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/EmberGlow.outputs:out>
+                float inputs:metallic = 0
+                float inputs:opacity.connect = </Root/BurnPaperMaterialHolder/DefaultMaterial/Opacity.outputs:out>
+                float inputs:opacityThreshold = 0.5
+                float inputs:roughness = 0.9
+                token outputs:out
+                float2 ui:nodegraph:node:pos = (93.5, 102.75)
+                int ui:nodegraph:node:stackingOrder = 15
+            }
+        }
+    }
+
+    def "Candle_1" (
+        prepend references = @../Candle_1.usdc@
+    )
+    {
+        quatf xformOp:orient = (0.7071068, -0.7071067, 0, 0)
+        float3 xformOp:scale = (0.129, 0.12899992, 0.12899992)
+        float3 xformOp:translate = (0.25610393, -0.12042194, -0.0073939804)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Candle_2" (
+        prepend references = @../Candle_2.usdc@
+    )
+    {
+        quatf xformOp:orient = (0.5923106, -0.5921059, 0.3864466, 0.38631308) (
+            customData = {
+                float3 euler = (-89.9802, 66.244, 0)
+            }
+        )
+        float3 xformOp:scale = (0.15, 0.14999999, 0.14999999)
+        float3 xformOp:translate = (-0.28021622, -0.16321942, 0.04187973)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Candle_3" (
+        prepend references = @../Candle_3.usdc@
+    )
+    {
+        quatf xformOp:orient = (0.7071068, -0.7071067, 0, 0)
+        float3 xformOp:scale = (0.08, 0.08, 0.08)
+        float3 xformOp:translate = (0.61945117, -0.19275656, 0.20693716)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Candle_3_Mid" (
+        prepend references = @../Candle_3_Mid.usdc@
+    )
+    {
+        quatf xformOp:orient = (0.6507059, -0.65048105, -0.27704632, -0.2769506) (
+            customData = {
+                float3 euler = (-89.98022, -46.124996, 0)
+            }
+        )
+        float3 xformOp:scale = (0.07, 0.06999998, 0.06999998)
+        float3 xformOp:translate = (0.59775865, -0.20921865, 0.28865233)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Candle_3_Small" (
+        prepend references = @../Candle_3_Small.usdc@
+    )
+    {
+        quatf xformOp:orient = (0.023793763, -0.02378554, -0.7068286, -0.70658433) (
+            customData = {
+                float3 euler = (-89.98022, -176.144, 0)
+            }
+        )
+        float3 xformOp:scale = (0.07000001, 0.07, 0.06999999)
+        float3 xformOp:translate = (0.3231918, -0.24396306, 0.20315114)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Lantern_A" (
+        prepend references = @../Lantern_A.usdc@
+    )
+    {
+        quatf xformOp:orient = (0.7071068, -0.7071067, 0, 0)
+        float3 xformOp:scale = (0.18, 0.18, 0.18)
+        float3 xformOp:translate = (0.6194074, 0.3947104, 0.029160772)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Lantern_B" (
+        prepend references = @../Lantern_B.usdc@
+    )
+    {
+        quatf xformOp:orient = (0.24201418, -0.24193056, 0.66453135, 0.66430175) (
+            customData = {
+                float3 euler = (-89.9802, 139.978, 0)
+            }
+        )
+        float3 xformOp:scale = (0.18, 0.18, 0.18)
+        float3 xformOp:translate = (0.7744437, 0.346251, 0.111275576)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Lantern_A_1" (
+        prepend references = @../Lantern_A.usdc@
+    )
+    {
+        quatf xformOp:orient = (0.7071068, -0.7071067, 0, 0)
+        float3 xformOp:scale = (0.18, 0.18000002, 0.18000002)
+        float3 xformOp:translate = (0.07397793, 0.38723245, -0.09162256)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Lantern_B_1" (
+        prepend references = @../Lantern_B.usdc@
+    )
+    {
+        quatf xformOp:orient = (0.7071068, -0.7071067, 0, 0)
+        float3 xformOp:scale = (0.15, 0.15, 0.15)
+        float3 xformOp:translate = (-0.34985074, 0.22245331, 0.015845161)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+}
+
