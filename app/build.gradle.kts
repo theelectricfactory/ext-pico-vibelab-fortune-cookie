@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.pico.theelectricfactory.vibelab.fortunecookie"
+        applicationId = "com.theelectricfactory.vibelab.fortunecookie"
         minSdk = 35
         targetSdk = 35
         versionCode = 1
@@ -50,7 +50,6 @@ dependencies {
     implementation(libs.platform)
     implementation(libs.foundation)
     implementation(libs.design)
-    implementation(project(":editor-asset"))
 }
 
 // Load-bearing: SpatialUI ships its own fork of compose.ui / compose.foundation under

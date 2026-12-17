@@ -31,4 +31,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "fortunecookie"
 include(":app")
-include(":editor-asset")

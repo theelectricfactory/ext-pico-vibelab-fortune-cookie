@@ -43,7 +43,7 @@ import com.pico.spatial.core.ecs.System as EcsSystem
  * two lambdas. Positions are in `Layout.kt`, and an [AttachmentPanel] declared without a `size` wraps
  * its content, so a panel's real size comes from Compose.
  *
- * The scene comes from the `:editor-asset` module — see [loadEditorScene]. Its `Cookie` node is the
+ * The scene comes from the packed `editor-asset.bundle` — see [loadEditorScene]. Its `Cookie` node is the
  * fortune cookie: tapping it plays its crack animation ([CookieCrack]), and once that is over a
  * fortune floats out and unfolds (see [spawnFortune]); the user can then drag the fortune wherever
  * they want. Each fortune lives in

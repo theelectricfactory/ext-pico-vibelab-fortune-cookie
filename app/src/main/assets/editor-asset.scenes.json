@@ -1,0 +1,5401 @@
+{
+  "activeScenePath": "Sources/Scenes/MyScene.usda",
+  "detail": "full",
+  "scenes": [
+    {
+      "bundlePath": "Sources/Scenes/MyScene.usda",
+      "container": {
+        "appContainer": "WindowContainer",
+        "bounded": true,
+        "contentHost": "SpatialView",
+        "coordinateSystem": "right-handed, meters",
+        "editorType": "Volume",
+        "isDefault": false,
+        "showUISample": false,
+        "sizeDp": [
+          2218,
+          1288,
+          778
+        ],
+        "sizeMeters": [
+          1.774399995803833,
+          1.0303999185562134,
+          0.6223999857902527
+        ],
+        "source": "editor-viewport-container-settings",
+        "spaceRequirement": "SharedSpace",
+        "unit": "DevicePoint",
+        "usageHint": "Use WindowContainer with SpatialView and keep loaded content inside the authored volume."
+      },
+      "entities": [
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie",
+          "name": "Cookie",
+          "parentPath": "Root",
+          "path": "Root/Cookie",
+          "protocolEntityId": "entity_59492078802960626",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.4792490005493164,
+              0.5199370384216309,
+              0.5197573304176331,
+              -0.4794144630432129
+            ],
+            "scale": [
+              0.335999995470047,
+              0.335999995470047,
+              0.335999995470047
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie",
+          "name": "FortuneCookie",
+          "parentPath": "Root/Cookie",
+          "path": "Root/Cookie/FortuneCookie",
+          "protocolEntityId": "entity_59492078802960627",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.0238980520516634,
+              0.007896759547293186,
+              -0.03959155082702637
+            ],
+            "rotation": [
+              0.017555292695760727,
+              -0.3962373733520508,
+              0.04063131660223007,
+              0.9170806407928467
+            ],
+            "scale": [
+              0.9999999403953552,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Cookie2_HalfR",
+          "name": "Cookie2_HalfR",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Cookie2_HalfR",
+          "protocolEntityId": "entity_59492078802960628",
+          "resources": {},
+          "transform": {
+            "position": [
+              1.4901161193847656e-8,
+              -2.7939677238464355e-9,
+              -0.29956334829330444
+            ],
+            "rotation": [
+              1.3825109945742042e-9,
+              -1.4901162970204496e-8,
+              1.4414500704162947e-9,
+              1
+            ],
+            "scale": [
+              0.9999998807907104,
+              0.9999999403953552,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Cookie2_HalfR/Cookie2_HalfR_mesh",
+          "name": "Cookie2_HalfR_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Cookie2_HalfR",
+          "path": "Root/Cookie/FortuneCookie/Cookie2_HalfR/Cookie2_HalfR_mesh",
+          "protocolEntityId": "entity_59492078802960629",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_02",
+          "name": "Crumb2_02",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_02",
+          "protocolEntityId": "entity_59492078802960630",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.1702333241701126,
+              -0.007641364820301533,
+              0.1702633798122406
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_02/Crumb2_02_mesh",
+          "name": "Crumb2_02_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_02",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_02/Crumb2_02_mesh",
+          "protocolEntityId": "entity_59492078802960631",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_13",
+          "name": "Crumb2_13",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_13",
+          "protocolEntityId": "entity_59492078802960632",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.0006313733756542206,
+              0.028126560151576996,
+              -0.08673208951950073
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_13/Crumb2_13_mesh",
+          "name": "Crumb2_13_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_13",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_13/Crumb2_13_mesh",
+          "protocolEntityId": "entity_59492078802960633",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_03",
+          "name": "Crumb2_03",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_03",
+          "protocolEntityId": "entity_59492078802960634",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.10850919783115387,
+              0.005737402010709047,
+              0.027038484811782837
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_03/Crumb2_03_mesh",
+          "name": "Crumb2_03_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_03",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_03/Crumb2_03_mesh",
+          "protocolEntityId": "entity_59492078802960635",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_00",
+          "name": "Crumb2_00",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_00",
+          "protocolEntityId": "entity_59492078802960636",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.13087891042232513,
+              0.01276853121817112,
+              0.02924209088087082
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_00/Crumb2_00_mesh",
+          "name": "Crumb2_00_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_00",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_00/Crumb2_00_mesh",
+          "protocolEntityId": "entity_59492078802960637",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_01",
+          "name": "Crumb2_01",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_01",
+          "protocolEntityId": "entity_59492078802960638",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.1988862007856369,
+              0.022562704980373383,
+              0.11229479312896729
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_01/Crumb2_01_mesh",
+          "name": "Crumb2_01_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_01",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_01/Crumb2_01_mesh",
+          "protocolEntityId": "entity_59492078802960639",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_06",
+          "name": "Crumb2_06",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_06",
+          "protocolEntityId": "entity_59492078802960640",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.04508034512400627,
+              0.00519165676087141,
+              0.01312127523124218
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_06/Crumb2_06_mesh",
+          "name": "Crumb2_06_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_06",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_06/Crumb2_06_mesh",
+          "protocolEntityId": "entity_59492078802960641",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Cookie2_HalfL",
+          "name": "Cookie2_HalfL",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Cookie2_HalfL",
+          "protocolEntityId": "entity_59492078802960642",
+          "resources": {},
+          "transform": {
+            "position": [
+              1.4901161193847656e-8,
+              -2.7939677238464355e-9,
+              -0.29956334829330444
+            ],
+            "rotation": [
+              1.3825109945742042e-9,
+              -1.4901162970204496e-8,
+              1.4414500704162947e-9,
+              1
+            ],
+            "scale": [
+              0.9999998807907104,
+              0.9999999403953552,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Cookie2_HalfL/Cookie2_HalfL_mesh",
+          "name": "Cookie2_HalfL_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Cookie2_HalfL",
+          "path": "Root/Cookie/FortuneCookie/Cookie2_HalfL/Cookie2_HalfL_mesh",
+          "protocolEntityId": "entity_59492078802960643",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_08",
+          "name": "Crumb2_08",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_08",
+          "protocolEntityId": "entity_59492078802960644",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.1540195196866989,
+              -0.0035881446674466133,
+              0.07404954731464386
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_08/Crumb2_08_mesh",
+          "name": "Crumb2_08_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_08",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_08/Crumb2_08_mesh",
+          "protocolEntityId": "entity_59492078802960645",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_10",
+          "name": "Crumb2_10",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_10",
+          "protocolEntityId": "entity_59492078802960646",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.14542901515960693,
+              0.009294245392084122,
+              0.04687199741601944
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_10/Crumb2_10_mesh",
+          "name": "Crumb2_10_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_10",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_10/Crumb2_10_mesh",
+          "protocolEntityId": "entity_59492078802960647",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_12",
+          "name": "Crumb2_12",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_12",
+          "protocolEntityId": "entity_59492078802960648",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.11394578218460083,
+              0.019478347152471542,
+              0.0032764971256256104
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_12/Crumb2_12_mesh",
+          "name": "Crumb2_12_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_12",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_12/Crumb2_12_mesh",
+          "protocolEntityId": "entity_59492078802960649",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_11",
+          "name": "Crumb2_11",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_11",
+          "protocolEntityId": "entity_59492078802960650",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.11008166521787643,
+              0.02650887705385685,
+              -0.017743313685059547
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_11/Crumb2_11_mesh",
+          "name": "Crumb2_11_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_11",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_11/Crumb2_11_mesh",
+          "protocolEntityId": "entity_59492078802960651",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_09",
+          "name": "Crumb2_09",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_09",
+          "protocolEntityId": "entity_59492078802960652",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.14857223629951477,
+              0.020433081313967705,
+              0.029974378645420074
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_09/Crumb2_09_mesh",
+          "name": "Crumb2_09_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_09",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_09/Crumb2_09_mesh",
+          "protocolEntityId": "entity_59492078802960653",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_04",
+          "name": "Crumb2_04",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_04",
+          "protocolEntityId": "entity_59492078802960654",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.07553409039974213,
+              0.014004763215780258,
+              -0.013765661045908928
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_04/Crumb2_04_mesh",
+          "name": "Crumb2_04_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_04",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_04/Crumb2_04_mesh",
+          "protocolEntityId": "entity_59492078802960655",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_07",
+          "name": "Crumb2_07",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_07",
+          "protocolEntityId": "entity_59492078802960656",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.15975266695022583,
+              0.007029897999018431,
+              0.05644923076033592
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_07/Crumb2_07_mesh",
+          "name": "Crumb2_07_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_07",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_07/Crumb2_07_mesh",
+          "protocolEntityId": "entity_59492078802960657",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_05",
+          "name": "Crumb2_05",
+          "parentPath": "Root/Cookie/FortuneCookie",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_05",
+          "protocolEntityId": "entity_59492078802960658",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.016740765422582626,
+              0.012738334946334362,
+              -0.025311291217803955
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              0,
+              0,
+              0
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_05/Crumb2_05_mesh",
+          "name": "Crumb2_05_mesh",
+          "parentPath": "Root/Cookie/FortuneCookie/Crumb2_05",
+          "path": "Root/Cookie/FortuneCookie/Crumb2_05/Crumb2_05_mesh",
+          "protocolEntityId": "entity_59492078802960659",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/_materials",
+          "name": "_materials",
+          "parentPath": "Root/Cookie",
+          "path": "Root/Cookie/_materials",
+          "protocolEntityId": "entity_59492078802960660",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/_materials/material0_usd",
+          "name": "material0_usd",
+          "parentPath": "Root/Cookie/_materials",
+          "path": "Root/Cookie/_materials/material0_usd",
+          "protocolEntityId": "entity_59492078802960661",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Cookie/env_light",
+          "name": "env_light",
+          "parentPath": "Root/Cookie",
+          "path": "Root/Cookie/env_light",
+          "protocolEntityId": "entity_59492078802960662",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SpotLight",
+          "name": "SpotLight",
+          "parentPath": "Root",
+          "path": "Root/SpotLight",
+          "protocolEntityId": "entity_59492078802960663",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.5,
+              -0.23100000619888306,
+              3
+            ],
+            "rotation": [
+              0,
+              0.17364831268787384,
+              0,
+              0.9848077297210693
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SpotLight_1",
+          "name": "SpotLight_1",
+          "parentPath": "Root",
+          "path": "Root/SpotLight_1",
+          "protocolEntityId": "entity_59492078802960664",
+          "resources": {},
+          "transform": {
+            "position": [
+              -1,
+              0,
+              3
+            ],
+            "rotation": [
+              0,
+              -0.17364831268787384,
+              0,
+              0.9848077297210693
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/SpotLight_2",
+          "name": "SpotLight_2",
+          "parentPath": "Root",
+          "path": "Root/SpotLight_2",
+          "protocolEntityId": "entity_59492078802960665",
+          "resources": {},
+          "transform": {
+            "position": [
+              -1,
+              -1,
+              3
+            ],
+            "rotation": [
+              0.008593963459134102,
+              -0.1736416518688202,
+              0.00151534762699157,
+              0.9847702383995056
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/plate",
+          "name": "plate",
+          "parentPath": "Root",
+          "path": "Root/plate",
+          "protocolEntityId": "entity_59492078802960666",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.004548174329102039,
+              -0.0973043367266655,
+              -0.051317472010850906
+            ],
+            "rotation": [
+              -0.5189407467842102,
+              0.16204728186130524,
+              0.22970996797084808,
+              0.8072636127471924
+            ],
+            "scale": [
+              1.5,
+              1.5,
+              1.5
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/plate/Plate_Bird",
+          "name": "Plate_Bird",
+          "parentPath": "Root/plate",
+          "path": "Root/plate/Plate_Bird",
+          "protocolEntityId": "entity_59492078802960667",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              -8.146033536604591e-8,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/plate/Plate_Bird/Circle_004",
+          "name": "Circle_004",
+          "parentPath": "Root/plate/Plate_Bird",
+          "path": "Root/plate/Plate_Bird/Circle_004",
+          "protocolEntityId": "entity_59492078802960668",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/plate/_materials",
+          "name": "_materials",
+          "parentPath": "Root/plate",
+          "path": "Root/plate/_materials",
+          "protocolEntityId": "entity_59492078802960669",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/plate/_materials/Plate_mat4",
+          "name": "Plate_mat4",
+          "parentPath": "Root/plate/_materials",
+          "path": "Root/plate/_materials/Plate_mat4",
+          "protocolEntityId": "entity_59492078802960670",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/FortuneAvailableParticles",
+          "name": "FortuneAvailableParticles",
+          "parentPath": "Root",
+          "path": "Root/FortuneAvailableParticles",
+          "protocolEntityId": "entity_59492078802960623",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              -0.032909147441387177,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/BurnPaperMaterialHolder",
+          "name": "BurnPaperMaterialHolder",
+          "parentPath": "Root",
+          "path": "Root/BurnPaperMaterialHolder",
+          "protocolEntityId": "entity_59492078802960671",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              -0.5,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/BurnPaperMaterialHolder/DefaultMaterial",
+          "name": "DefaultMaterial",
+          "parentPath": "Root/BurnPaperMaterialHolder",
+          "path": "Root/BurnPaperMaterialHolder/DefaultMaterial",
+          "protocolEntityId": "entity_59492078802960672",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_1",
+          "name": "Candle_1",
+          "parentPath": "Root",
+          "path": "Root/Candle_1",
+          "protocolEntityId": "entity_59492078802960673",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.2561039328575134,
+              -0.12042193859815598,
+              -0.007393980398774147
+            ],
+            "rotation": [
+              -0.7071067094802856,
+              0,
+              0,
+              0.70710688829422
+            ],
+            "scale": [
+              0.1289999932050705,
+              0.12899991869926453,
+              0.12899991869926453
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_1/Mesh_0",
+          "name": "Mesh_0",
+          "parentPath": "Root/Candle_1",
+          "path": "Root/Candle_1/Mesh_0",
+          "protocolEntityId": "entity_59492078802960674",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.0004875063896179199,
+              -0.000625908374786377,
+              0.2577904462814331
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_1/Mesh_0/Mesh_0",
+          "name": "Mesh_0",
+          "parentPath": "Root/Candle_1/Mesh_0",
+          "path": "Root/Candle_1/Mesh_0/Mesh_0",
+          "protocolEntityId": "entity_59492078802960675",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_1/_materials",
+          "name": "_materials",
+          "parentPath": "Root/Candle_1",
+          "path": "Root/Candle_1/_materials",
+          "protocolEntityId": "entity_59492078802960676",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_1/_materials/Material_0",
+          "name": "Material_0",
+          "parentPath": "Root/Candle_1/_materials",
+          "path": "Root/Candle_1/_materials/Material_0",
+          "protocolEntityId": "entity_59492078802960677",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_2",
+          "name": "Candle_2",
+          "parentPath": "Root",
+          "path": "Root/Candle_2",
+          "protocolEntityId": "entity_59492078802960678",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.2802162170410156,
+              -0.1632194221019745,
+              0.04187972843647003
+            ],
+            "rotation": [
+              -0.5921058654785156,
+              0.3864465653896332,
+              0.3863130807876587,
+              0.5923106074333191
+            ],
+            "scale": [
+              0.15000000596046448,
+              0.1499999761581421,
+              0.14999999105930328
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_2/Mesh_0_001",
+          "name": "Mesh_0_001",
+          "parentPath": "Root/Candle_2",
+          "path": "Root/Candle_2/Mesh_0_001",
+          "protocolEntityId": "entity_59492078802960679",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.0009070113301277161,
+              -0.0007924363017082214,
+              0.07864248752593994
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_2/Mesh_0_001/Mesh_0_001",
+          "name": "Mesh_0_001",
+          "parentPath": "Root/Candle_2/Mesh_0_001",
+          "path": "Root/Candle_2/Mesh_0_001/Mesh_0_001",
+          "protocolEntityId": "entity_59492078802960680",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_2/_materials",
+          "name": "_materials",
+          "parentPath": "Root/Candle_2",
+          "path": "Root/Candle_2/_materials",
+          "protocolEntityId": "entity_59492078802960681",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_2/_materials/Material_0_001",
+          "name": "Material_0_001",
+          "parentPath": "Root/Candle_2/_materials",
+          "path": "Root/Candle_2/_materials/Material_0_001",
+          "protocolEntityId": "entity_59492078802960682",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3",
+          "name": "Candle_3",
+          "parentPath": "Root",
+          "path": "Root/Candle_3",
+          "protocolEntityId": "entity_59492078802960683",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.6194511651992798,
+              -0.1927565634250641,
+              0.20693716406822205
+            ],
+            "rotation": [
+              -0.7071067094802856,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              0.07999999821186066,
+              0.07999999821186066,
+              0.07999999821186066
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3/Mesh_0_002",
+          "name": "Mesh_0_002",
+          "parentPath": "Root/Candle_3",
+          "path": "Root/Candle_3/Mesh_0_002",
+          "protocolEntityId": "entity_59492078802960684",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.0005794912576675415,
+              -0.0009189844131469727,
+              0.22737255692481995
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3/Mesh_0_002/Mesh_0_002",
+          "name": "Mesh_0_002",
+          "parentPath": "Root/Candle_3/Mesh_0_002",
+          "path": "Root/Candle_3/Mesh_0_002/Mesh_0_002",
+          "protocolEntityId": "entity_59492078802960685",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3/_materials",
+          "name": "_materials",
+          "parentPath": "Root/Candle_3",
+          "path": "Root/Candle_3/_materials",
+          "protocolEntityId": "entity_59492078802960686",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3/_materials/Material_0_002",
+          "name": "Material_0_002",
+          "parentPath": "Root/Candle_3/_materials",
+          "path": "Root/Candle_3/_materials/Material_0_002",
+          "protocolEntityId": "entity_59492078802960687",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3_Mid",
+          "name": "Candle_3_Mid",
+          "parentPath": "Root",
+          "path": "Root/Candle_3_Mid",
+          "protocolEntityId": "entity_59492078802960688",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.5977586507797241,
+              -0.20921865105628967,
+              0.28865233063697815
+            ],
+            "rotation": [
+              -0.6504810452461243,
+              -0.2770463228225708,
+              -0.2769505977630615,
+              0.650705873966217
+            ],
+            "scale": [
+              0.07000000029802322,
+              0.06999997794628143,
+              0.06999997794628143
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3_Mid/Vela_Gruesa_Consumida",
+          "name": "Vela_Gruesa_Consumida",
+          "parentPath": "Root/Candle_3_Mid",
+          "path": "Root/Candle_3_Mid/Vela_Gruesa_Consumida",
+          "protocolEntityId": "entity_59492078802960689",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.000579535961151123,
+              -0.0009189844131469727,
+              0.47737255692481995
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3_Mid/Vela_Gruesa_Consumida/Vela_Gruesa_Consumida",
+          "name": "Vela_Gruesa_Consumida",
+          "parentPath": "Root/Candle_3_Mid/Vela_Gruesa_Consumida",
+          "path": "Root/Candle_3_Mid/Vela_Gruesa_Consumida/Vela_Gruesa_Consumida",
+          "protocolEntityId": "entity_59492078802960690",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3_Mid/_materials",
+          "name": "_materials",
+          "parentPath": "Root/Candle_3_Mid",
+          "path": "Root/Candle_3_Mid/_materials",
+          "protocolEntityId": "entity_59492078802960691",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3_Mid/_materials/Material_0_002",
+          "name": "Material_0_002",
+          "parentPath": "Root/Candle_3_Mid/_materials",
+          "path": "Root/Candle_3_Mid/_materials/Material_0_002",
+          "protocolEntityId": "entity_59492078802960692",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3_Small",
+          "name": "Candle_3_Small",
+          "parentPath": "Root",
+          "path": "Root/Candle_3_Small",
+          "protocolEntityId": "entity_59492078802960693",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.3231917917728424,
+              -0.2439630627632141,
+              0.203151136636734
+            ],
+            "rotation": [
+              0.023785540834069252,
+              0.7068285942077637,
+              0.7065843939781189,
+              -0.02379375882446766
+            ],
+            "scale": [
+              0.07000000774860382,
+              0.07000000029802322,
+              0.06999998539686203
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3_Small/Vela_Gruesa_MuyConsumida",
+          "name": "Vela_Gruesa_MuyConsumida",
+          "parentPath": "Root/Candle_3_Small",
+          "path": "Root/Candle_3_Small/Vela_Gruesa_MuyConsumida",
+          "protocolEntityId": "entity_59492078802960694",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.0005794763565063477,
+              -0.0009189844131469727,
+              0.7273725271224976
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3_Small/Vela_Gruesa_MuyConsumida/Vela_Gruesa_MuyConsumida",
+          "name": "Vela_Gruesa_MuyConsumida",
+          "parentPath": "Root/Candle_3_Small/Vela_Gruesa_MuyConsumida",
+          "path": "Root/Candle_3_Small/Vela_Gruesa_MuyConsumida/Vela_Gruesa_MuyConsumida",
+          "protocolEntityId": "entity_59492078802960695",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3_Small/_materials",
+          "name": "_materials",
+          "parentPath": "Root/Candle_3_Small",
+          "path": "Root/Candle_3_Small/_materials",
+          "protocolEntityId": "entity_59492078802960696",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Candle_3_Small/_materials/Material_0_002",
+          "name": "Material_0_002",
+          "parentPath": "Root/Candle_3_Small/_materials",
+          "path": "Root/Candle_3_Small/_materials/Material_0_002",
+          "protocolEntityId": "entity_59492078802960697",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_A",
+          "name": "Lantern_A",
+          "parentPath": "Root",
+          "path": "Root/Lantern_A",
+          "protocolEntityId": "entity_59492078802960698",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.6194074153900146,
+              0.39471039175987244,
+              0.029160771518945694
+            ],
+            "rotation": [
+              -0.7071067094802856,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              0.18000000715255737,
+              0.18000000715255737,
+              0.18000000715255737
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_A/Lantern_A",
+          "name": "Lantern_A",
+          "parentPath": "Root/Lantern_A",
+          "path": "Root/Lantern_A/Lantern_A",
+          "protocolEntityId": "entity_59492078802960699",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.559473991394043,
+              0.11028444766998291,
+              -0.459353506565094
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_A/Lantern_A/Lantern_A",
+          "name": "Lantern_A",
+          "parentPath": "Root/Lantern_A/Lantern_A",
+          "path": "Root/Lantern_A/Lantern_A/Lantern_A",
+          "protocolEntityId": "entity_59492078802960700",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_A/_materials",
+          "name": "_materials",
+          "parentPath": "Root/Lantern_A",
+          "path": "Root/Lantern_A/_materials",
+          "protocolEntityId": "entity_59492078802960701",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_A/_materials/Material_0_003",
+          "name": "Material_0_003",
+          "parentPath": "Root/Lantern_A/_materials",
+          "path": "Root/Lantern_A/_materials/Material_0_003",
+          "protocolEntityId": "entity_59492078802960702",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_B",
+          "name": "Lantern_B",
+          "parentPath": "Root",
+          "path": "Root/Lantern_B",
+          "protocolEntityId": "entity_59492078802960703",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.7744436860084534,
+              0.3462510108947754,
+              0.1112755760550499
+            ],
+            "rotation": [
+              -0.24193055927753448,
+              0.6645313501358032,
+              0.6643017530441284,
+              0.24201418459415436
+            ],
+            "scale": [
+              0.18000000715255737,
+              0.18000000715255737,
+              0.18000000715255737
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_B/Lantern_B",
+          "name": "Lantern_B",
+          "parentPath": "Root/Lantern_B",
+          "path": "Root/Lantern_B/Lantern_B",
+          "protocolEntityId": "entity_59492078802960704",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.4601064622402191,
+              -0.013795480132102966,
+              0.012152999639511108
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_B/Lantern_B/Lantern_B",
+          "name": "Lantern_B",
+          "parentPath": "Root/Lantern_B/Lantern_B",
+          "path": "Root/Lantern_B/Lantern_B/Lantern_B",
+          "protocolEntityId": "entity_59492078802960705",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_B/_materials",
+          "name": "_materials",
+          "parentPath": "Root/Lantern_B",
+          "path": "Root/Lantern_B/_materials",
+          "protocolEntityId": "entity_59492078802960706",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_B/_materials/Material_0_003",
+          "name": "Material_0_003",
+          "parentPath": "Root/Lantern_B/_materials",
+          "path": "Root/Lantern_B/_materials/Material_0_003",
+          "protocolEntityId": "entity_59492078802960707",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_A_1",
+          "name": "Lantern_A_1",
+          "parentPath": "Root",
+          "path": "Root/Lantern_A_1",
+          "protocolEntityId": "entity_59492078802960708",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.07397793233394623,
+              0.3872324526309967,
+              -0.09162256121635437
+            ],
+            "rotation": [
+              -0.7071067094802856,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              0.18000000715255737,
+              0.18000002205371857,
+              0.18000002205371857
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_A_1/Lantern_A",
+          "name": "Lantern_A",
+          "parentPath": "Root/Lantern_A_1",
+          "path": "Root/Lantern_A_1/Lantern_A",
+          "protocolEntityId": "entity_59492078802960709",
+          "resources": {},
+          "transform": {
+            "position": [
+              0.559473991394043,
+              0.11028444766998291,
+              -0.459353506565094
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_A_1/Lantern_A/Lantern_A",
+          "name": "Lantern_A",
+          "parentPath": "Root/Lantern_A_1/Lantern_A",
+          "path": "Root/Lantern_A_1/Lantern_A/Lantern_A",
+          "protocolEntityId": "entity_59492078802960710",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_A_1/_materials",
+          "name": "_materials",
+          "parentPath": "Root/Lantern_A_1",
+          "path": "Root/Lantern_A_1/_materials",
+          "protocolEntityId": "entity_59492078802960711",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_A_1/_materials/Material_0_003",
+          "name": "Material_0_003",
+          "parentPath": "Root/Lantern_A_1/_materials",
+          "path": "Root/Lantern_A_1/_materials/Material_0_003",
+          "protocolEntityId": "entity_59492078802960712",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_B_1",
+          "name": "Lantern_B_1",
+          "parentPath": "Root",
+          "path": "Root/Lantern_B_1",
+          "protocolEntityId": "entity_59492078802960713",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.34985074400901794,
+              0.222453311085701,
+              0.0158451609313488
+            ],
+            "rotation": [
+              -0.7071067094802856,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              0.15000000596046448,
+              0.15000000596046448,
+              0.15000000596046448
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_B_1/Lantern_B",
+          "name": "Lantern_B",
+          "parentPath": "Root/Lantern_B_1",
+          "path": "Root/Lantern_B_1/Lantern_B",
+          "protocolEntityId": "entity_59492078802960714",
+          "resources": {},
+          "transform": {
+            "position": [
+              -0.4601064622402191,
+              -0.013795480132102966,
+              0.012152999639511108
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_B_1/Lantern_B/Lantern_B",
+          "name": "Lantern_B",
+          "parentPath": "Root/Lantern_B_1/Lantern_B",
+          "path": "Root/Lantern_B_1/Lantern_B/Lantern_B",
+          "protocolEntityId": "entity_59492078802960715",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_B_1/_materials",
+          "name": "_materials",
+          "parentPath": "Root/Lantern_B_1",
+          "path": "Root/Lantern_B_1/_materials",
+          "protocolEntityId": "entity_59492078802960716",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Lantern_B_1/_materials/Material_0_003",
+          "name": "Material_0_003",
+          "parentPath": "Root/Lantern_B_1/_materials",
+          "path": "Root/Lantern_B_1/_materials/Material_0_003",
+          "protocolEntityId": "entity_59492078802960717",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "entityCount": 93,
+      "guid": "7bd3806d-4dfd-47f7-8b8b-1b4233affe4f",
+      "hierarchy": [
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Cookie2_HalfR/Cookie2_HalfR_mesh",
+                      "name": "Cookie2_HalfR_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Cookie2_HalfR/Cookie2_HalfR_mesh",
+                      "protocolEntityId": "entity_59492078802960629",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Cookie2_HalfR",
+                  "name": "Cookie2_HalfR",
+                  "path": "Root/Cookie/FortuneCookie/Cookie2_HalfR",
+                  "protocolEntityId": "entity_59492078802960628",
+                  "transform": {
+                    "position": [
+                      1.4901161193847656e-8,
+                      -2.7939677238464355e-9,
+                      -0.29956334829330444
+                    ],
+                    "rotation": [
+                      1.3825109945742042e-9,
+                      -1.4901162970204496e-8,
+                      1.4414500704162947e-9,
+                      1
+                    ],
+                    "scale": [
+                      0.9999998807907104,
+                      0.9999999403953552,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_02/Crumb2_02_mesh",
+                      "name": "Crumb2_02_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_02/Crumb2_02_mesh",
+                      "protocolEntityId": "entity_59492078802960631",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_02",
+                  "name": "Crumb2_02",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_02",
+                  "protocolEntityId": "entity_59492078802960630",
+                  "transform": {
+                    "position": [
+                      -0.1702333241701126,
+                      -0.007641364820301533,
+                      0.1702633798122406
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_13/Crumb2_13_mesh",
+                      "name": "Crumb2_13_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_13/Crumb2_13_mesh",
+                      "protocolEntityId": "entity_59492078802960633",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_13",
+                  "name": "Crumb2_13",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_13",
+                  "protocolEntityId": "entity_59492078802960632",
+                  "transform": {
+                    "position": [
+                      -0.0006313733756542206,
+                      0.028126560151576996,
+                      -0.08673208951950073
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_03/Crumb2_03_mesh",
+                      "name": "Crumb2_03_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_03/Crumb2_03_mesh",
+                      "protocolEntityId": "entity_59492078802960635",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_03",
+                  "name": "Crumb2_03",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_03",
+                  "protocolEntityId": "entity_59492078802960634",
+                  "transform": {
+                    "position": [
+                      -0.10850919783115387,
+                      0.005737402010709047,
+                      0.027038484811782837
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_00/Crumb2_00_mesh",
+                      "name": "Crumb2_00_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_00/Crumb2_00_mesh",
+                      "protocolEntityId": "entity_59492078802960637",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_00",
+                  "name": "Crumb2_00",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_00",
+                  "protocolEntityId": "entity_59492078802960636",
+                  "transform": {
+                    "position": [
+                      0.13087891042232513,
+                      0.01276853121817112,
+                      0.02924209088087082
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_01/Crumb2_01_mesh",
+                      "name": "Crumb2_01_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_01/Crumb2_01_mesh",
+                      "protocolEntityId": "entity_59492078802960639",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_01",
+                  "name": "Crumb2_01",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_01",
+                  "protocolEntityId": "entity_59492078802960638",
+                  "transform": {
+                    "position": [
+                      0.1988862007856369,
+                      0.022562704980373383,
+                      0.11229479312896729
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_06/Crumb2_06_mesh",
+                      "name": "Crumb2_06_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_06/Crumb2_06_mesh",
+                      "protocolEntityId": "entity_59492078802960641",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_06",
+                  "name": "Crumb2_06",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_06",
+                  "protocolEntityId": "entity_59492078802960640",
+                  "transform": {
+                    "position": [
+                      -0.04508034512400627,
+                      0.00519165676087141,
+                      0.01312127523124218
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Cookie2_HalfL/Cookie2_HalfL_mesh",
+                      "name": "Cookie2_HalfL_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Cookie2_HalfL/Cookie2_HalfL_mesh",
+                      "protocolEntityId": "entity_59492078802960643",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Cookie2_HalfL",
+                  "name": "Cookie2_HalfL",
+                  "path": "Root/Cookie/FortuneCookie/Cookie2_HalfL",
+                  "protocolEntityId": "entity_59492078802960642",
+                  "transform": {
+                    "position": [
+                      1.4901161193847656e-8,
+                      -2.7939677238464355e-9,
+                      -0.29956334829330444
+                    ],
+                    "rotation": [
+                      1.3825109945742042e-9,
+                      -1.4901162970204496e-8,
+                      1.4414500704162947e-9,
+                      1
+                    ],
+                    "scale": [
+                      0.9999998807907104,
+                      0.9999999403953552,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_08/Crumb2_08_mesh",
+                      "name": "Crumb2_08_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_08/Crumb2_08_mesh",
+                      "protocolEntityId": "entity_59492078802960645",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_08",
+                  "name": "Crumb2_08",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_08",
+                  "protocolEntityId": "entity_59492078802960644",
+                  "transform": {
+                    "position": [
+                      -0.1540195196866989,
+                      -0.0035881446674466133,
+                      0.07404954731464386
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_10/Crumb2_10_mesh",
+                      "name": "Crumb2_10_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_10/Crumb2_10_mesh",
+                      "protocolEntityId": "entity_59492078802960647",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_10",
+                  "name": "Crumb2_10",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_10",
+                  "protocolEntityId": "entity_59492078802960646",
+                  "transform": {
+                    "position": [
+                      0.14542901515960693,
+                      0.009294245392084122,
+                      0.04687199741601944
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_12/Crumb2_12_mesh",
+                      "name": "Crumb2_12_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_12/Crumb2_12_mesh",
+                      "protocolEntityId": "entity_59492078802960649",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_12",
+                  "name": "Crumb2_12",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_12",
+                  "protocolEntityId": "entity_59492078802960648",
+                  "transform": {
+                    "position": [
+                      0.11394578218460083,
+                      0.019478347152471542,
+                      0.0032764971256256104
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_11/Crumb2_11_mesh",
+                      "name": "Crumb2_11_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_11/Crumb2_11_mesh",
+                      "protocolEntityId": "entity_59492078802960651",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_11",
+                  "name": "Crumb2_11",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_11",
+                  "protocolEntityId": "entity_59492078802960650",
+                  "transform": {
+                    "position": [
+                      -0.11008166521787643,
+                      0.02650887705385685,
+                      -0.017743313685059547
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_09/Crumb2_09_mesh",
+                      "name": "Crumb2_09_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_09/Crumb2_09_mesh",
+                      "protocolEntityId": "entity_59492078802960653",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_09",
+                  "name": "Crumb2_09",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_09",
+                  "protocolEntityId": "entity_59492078802960652",
+                  "transform": {
+                    "position": [
+                      0.14857223629951477,
+                      0.020433081313967705,
+                      0.029974378645420074
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_04/Crumb2_04_mesh",
+                      "name": "Crumb2_04_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_04/Crumb2_04_mesh",
+                      "protocolEntityId": "entity_59492078802960655",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_04",
+                  "name": "Crumb2_04",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_04",
+                  "protocolEntityId": "entity_59492078802960654",
+                  "transform": {
+                    "position": [
+                      -0.07553409039974213,
+                      0.014004763215780258,
+                      -0.013765661045908928
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_07/Crumb2_07_mesh",
+                      "name": "Crumb2_07_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_07/Crumb2_07_mesh",
+                      "protocolEntityId": "entity_59492078802960657",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_07",
+                  "name": "Crumb2_07",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_07",
+                  "protocolEntityId": "entity_59492078802960656",
+                  "transform": {
+                    "position": [
+                      -0.15975266695022583,
+                      0.007029897999018431,
+                      0.05644923076033592
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_05/Crumb2_05_mesh",
+                      "name": "Crumb2_05_mesh",
+                      "path": "Root/Cookie/FortuneCookie/Crumb2_05/Crumb2_05_mesh",
+                      "protocolEntityId": "entity_59492078802960659",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "entityId": "scene:myscene:Root/Cookie/FortuneCookie/Crumb2_05",
+                  "name": "Crumb2_05",
+                  "path": "Root/Cookie/FortuneCookie/Crumb2_05",
+                  "protocolEntityId": "entity_59492078802960658",
+                  "transform": {
+                    "position": [
+                      0.016740765422582626,
+                      0.012738334946334362,
+                      -0.025311291217803955
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Cookie/FortuneCookie",
+              "name": "FortuneCookie",
+              "path": "Root/Cookie/FortuneCookie",
+              "protocolEntityId": "entity_59492078802960627",
+              "transform": {
+                "position": [
+                  0.0238980520516634,
+                  0.007896759547293186,
+                  -0.03959155082702637
+                ],
+                "rotation": [
+                  0.017555292695760727,
+                  -0.3962373733520508,
+                  0.04063131660223007,
+                  0.9170806407928467
+                ],
+                "scale": [
+                  0.9999999403953552,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Cookie/_materials/material0_usd",
+                  "name": "material0_usd",
+                  "path": "Root/Cookie/_materials/material0_usd",
+                  "protocolEntityId": "entity_59492078802960661",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Cookie/_materials",
+              "name": "_materials",
+              "path": "Root/Cookie/_materials",
+              "protocolEntityId": "entity_59492078802960660",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [],
+              "entityId": "scene:myscene:Root/Cookie/env_light",
+              "name": "env_light",
+              "path": "Root/Cookie/env_light",
+              "protocolEntityId": "entity_59492078802960662",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Cookie",
+          "name": "Cookie",
+          "path": "Root/Cookie",
+          "protocolEntityId": "entity_59492078802960626",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0.4792490005493164,
+              0.5199370384216309,
+              0.5197573304176331,
+              -0.4794144630432129
+            ],
+            "scale": [
+              0.335999995470047,
+              0.335999995470047,
+              0.335999995470047
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [],
+          "entityId": "scene:myscene:Root/SpotLight",
+          "name": "SpotLight",
+          "path": "Root/SpotLight",
+          "protocolEntityId": "entity_59492078802960663",
+          "transform": {
+            "position": [
+              0.5,
+              -0.23100000619888306,
+              3
+            ],
+            "rotation": [
+              0,
+              0.17364831268787384,
+              0,
+              0.9848077297210693
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [],
+          "entityId": "scene:myscene:Root/SpotLight_1",
+          "name": "SpotLight_1",
+          "path": "Root/SpotLight_1",
+          "protocolEntityId": "entity_59492078802960664",
+          "transform": {
+            "position": [
+              -1,
+              0,
+              3
+            ],
+            "rotation": [
+              0,
+              -0.17364831268787384,
+              0,
+              0.9848077297210693
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [],
+          "entityId": "scene:myscene:Root/SpotLight_2",
+          "name": "SpotLight_2",
+          "path": "Root/SpotLight_2",
+          "protocolEntityId": "entity_59492078802960665",
+          "transform": {
+            "position": [
+              -1,
+              -1,
+              3
+            ],
+            "rotation": [
+              0.008593963459134102,
+              -0.1736416518688202,
+              0.00151534762699157,
+              0.9847702383995056
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/plate/Plate_Bird/Circle_004",
+                  "name": "Circle_004",
+                  "path": "Root/plate/Plate_Bird/Circle_004",
+                  "protocolEntityId": "entity_59492078802960668",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/plate/Plate_Bird",
+              "name": "Plate_Bird",
+              "path": "Root/plate/Plate_Bird",
+              "protocolEntityId": "entity_59492078802960667",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  -8.146033536604591e-8,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/plate/_materials/Plate_mat4",
+                  "name": "Plate_mat4",
+                  "path": "Root/plate/_materials/Plate_mat4",
+                  "protocolEntityId": "entity_59492078802960670",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/plate/_materials",
+              "name": "_materials",
+              "path": "Root/plate/_materials",
+              "protocolEntityId": "entity_59492078802960669",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/plate",
+          "name": "plate",
+          "path": "Root/plate",
+          "protocolEntityId": "entity_59492078802960666",
+          "transform": {
+            "position": [
+              -0.004548174329102039,
+              -0.0973043367266655,
+              -0.051317472010850906
+            ],
+            "rotation": [
+              -0.5189407467842102,
+              0.16204728186130524,
+              0.22970996797084808,
+              0.8072636127471924
+            ],
+            "scale": [
+              1.5,
+              1.5,
+              1.5
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [],
+          "entityId": "scene:myscene:Root/FortuneAvailableParticles",
+          "name": "FortuneAvailableParticles",
+          "path": "Root/FortuneAvailableParticles",
+          "protocolEntityId": "entity_59492078802960623",
+          "transform": {
+            "position": [
+              0,
+              -0.032909147441387177,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "entityId": "scene:myscene:Root/BurnPaperMaterialHolder/DefaultMaterial",
+              "name": "DefaultMaterial",
+              "path": "Root/BurnPaperMaterialHolder/DefaultMaterial",
+              "protocolEntityId": "entity_59492078802960672",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/BurnPaperMaterialHolder",
+          "name": "BurnPaperMaterialHolder",
+          "path": "Root/BurnPaperMaterialHolder",
+          "protocolEntityId": "entity_59492078802960671",
+          "transform": {
+            "position": [
+              0,
+              -0.5,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candle_1/Mesh_0/Mesh_0",
+                  "name": "Mesh_0",
+                  "path": "Root/Candle_1/Mesh_0/Mesh_0",
+                  "protocolEntityId": "entity_59492078802960675",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candle_1/Mesh_0",
+              "name": "Mesh_0",
+              "path": "Root/Candle_1/Mesh_0",
+              "protocolEntityId": "entity_59492078802960674",
+              "transform": {
+                "position": [
+                  0.0004875063896179199,
+                  -0.000625908374786377,
+                  0.2577904462814331
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candle_1/_materials/Material_0",
+                  "name": "Material_0",
+                  "path": "Root/Candle_1/_materials/Material_0",
+                  "protocolEntityId": "entity_59492078802960677",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candle_1/_materials",
+              "name": "_materials",
+              "path": "Root/Candle_1/_materials",
+              "protocolEntityId": "entity_59492078802960676",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Candle_1",
+          "name": "Candle_1",
+          "path": "Root/Candle_1",
+          "protocolEntityId": "entity_59492078802960673",
+          "transform": {
+            "position": [
+              0.2561039328575134,
+              -0.12042193859815598,
+              -0.007393980398774147
+            ],
+            "rotation": [
+              -0.7071067094802856,
+              0,
+              0,
+              0.70710688829422
+            ],
+            "scale": [
+              0.1289999932050705,
+              0.12899991869926453,
+              0.12899991869926453
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candle_2/Mesh_0_001/Mesh_0_001",
+                  "name": "Mesh_0_001",
+                  "path": "Root/Candle_2/Mesh_0_001/Mesh_0_001",
+                  "protocolEntityId": "entity_59492078802960680",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candle_2/Mesh_0_001",
+              "name": "Mesh_0_001",
+              "path": "Root/Candle_2/Mesh_0_001",
+              "protocolEntityId": "entity_59492078802960679",
+              "transform": {
+                "position": [
+                  0.0009070113301277161,
+                  -0.0007924363017082214,
+                  0.07864248752593994
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candle_2/_materials/Material_0_001",
+                  "name": "Material_0_001",
+                  "path": "Root/Candle_2/_materials/Material_0_001",
+                  "protocolEntityId": "entity_59492078802960682",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candle_2/_materials",
+              "name": "_materials",
+              "path": "Root/Candle_2/_materials",
+              "protocolEntityId": "entity_59492078802960681",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Candle_2",
+          "name": "Candle_2",
+          "path": "Root/Candle_2",
+          "protocolEntityId": "entity_59492078802960678",
+          "transform": {
+            "position": [
+              -0.2802162170410156,
+              -0.1632194221019745,
+              0.04187972843647003
+            ],
+            "rotation": [
+              -0.5921058654785156,
+              0.3864465653896332,
+              0.3863130807876587,
+              0.5923106074333191
+            ],
+            "scale": [
+              0.15000000596046448,
+              0.1499999761581421,
+              0.14999999105930328
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candle_3/Mesh_0_002/Mesh_0_002",
+                  "name": "Mesh_0_002",
+                  "path": "Root/Candle_3/Mesh_0_002/Mesh_0_002",
+                  "protocolEntityId": "entity_59492078802960685",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candle_3/Mesh_0_002",
+              "name": "Mesh_0_002",
+              "path": "Root/Candle_3/Mesh_0_002",
+              "protocolEntityId": "entity_59492078802960684",
+              "transform": {
+                "position": [
+                  0.0005794912576675415,
+                  -0.0009189844131469727,
+                  0.22737255692481995
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candle_3/_materials/Material_0_002",
+                  "name": "Material_0_002",
+                  "path": "Root/Candle_3/_materials/Material_0_002",
+                  "protocolEntityId": "entity_59492078802960687",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candle_3/_materials",
+              "name": "_materials",
+              "path": "Root/Candle_3/_materials",
+              "protocolEntityId": "entity_59492078802960686",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Candle_3",
+          "name": "Candle_3",
+          "path": "Root/Candle_3",
+          "protocolEntityId": "entity_59492078802960683",
+          "transform": {
+            "position": [
+              0.6194511651992798,
+              -0.1927565634250641,
+              0.20693716406822205
+            ],
+            "rotation": [
+              -0.7071067094802856,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              0.07999999821186066,
+              0.07999999821186066,
+              0.07999999821186066
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candle_3_Mid/Vela_Gruesa_Consumida/Vela_Gruesa_Consumida",
+                  "name": "Vela_Gruesa_Consumida",
+                  "path": "Root/Candle_3_Mid/Vela_Gruesa_Consumida/Vela_Gruesa_Consumida",
+                  "protocolEntityId": "entity_59492078802960690",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candle_3_Mid/Vela_Gruesa_Consumida",
+              "name": "Vela_Gruesa_Consumida",
+              "path": "Root/Candle_3_Mid/Vela_Gruesa_Consumida",
+              "protocolEntityId": "entity_59492078802960689",
+              "transform": {
+                "position": [
+                  0.000579535961151123,
+                  -0.0009189844131469727,
+                  0.47737255692481995
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candle_3_Mid/_materials/Material_0_002",
+                  "name": "Material_0_002",
+                  "path": "Root/Candle_3_Mid/_materials/Material_0_002",
+                  "protocolEntityId": "entity_59492078802960692",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candle_3_Mid/_materials",
+              "name": "_materials",
+              "path": "Root/Candle_3_Mid/_materials",
+              "protocolEntityId": "entity_59492078802960691",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Candle_3_Mid",
+          "name": "Candle_3_Mid",
+          "path": "Root/Candle_3_Mid",
+          "protocolEntityId": "entity_59492078802960688",
+          "transform": {
+            "position": [
+              0.5977586507797241,
+              -0.20921865105628967,
+              0.28865233063697815
+            ],
+            "rotation": [
+              -0.6504810452461243,
+              -0.2770463228225708,
+              -0.2769505977630615,
+              0.650705873966217
+            ],
+            "scale": [
+              0.07000000029802322,
+              0.06999997794628143,
+              0.06999997794628143
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candle_3_Small/Vela_Gruesa_MuyConsumida/Vela_Gruesa_MuyConsumida",
+                  "name": "Vela_Gruesa_MuyConsumida",
+                  "path": "Root/Candle_3_Small/Vela_Gruesa_MuyConsumida/Vela_Gruesa_MuyConsumida",
+                  "protocolEntityId": "entity_59492078802960695",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candle_3_Small/Vela_Gruesa_MuyConsumida",
+              "name": "Vela_Gruesa_MuyConsumida",
+              "path": "Root/Candle_3_Small/Vela_Gruesa_MuyConsumida",
+              "protocolEntityId": "entity_59492078802960694",
+              "transform": {
+                "position": [
+                  0.0005794763565063477,
+                  -0.0009189844131469727,
+                  0.7273725271224976
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Candle_3_Small/_materials/Material_0_002",
+                  "name": "Material_0_002",
+                  "path": "Root/Candle_3_Small/_materials/Material_0_002",
+                  "protocolEntityId": "entity_59492078802960697",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Candle_3_Small/_materials",
+              "name": "_materials",
+              "path": "Root/Candle_3_Small/_materials",
+              "protocolEntityId": "entity_59492078802960696",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Candle_3_Small",
+          "name": "Candle_3_Small",
+          "path": "Root/Candle_3_Small",
+          "protocolEntityId": "entity_59492078802960693",
+          "transform": {
+            "position": [
+              0.3231917917728424,
+              -0.2439630627632141,
+              0.203151136636734
+            ],
+            "rotation": [
+              0.023785540834069252,
+              0.7068285942077637,
+              0.7065843939781189,
+              -0.02379375882446766
+            ],
+            "scale": [
+              0.07000000774860382,
+              0.07000000029802322,
+              0.06999998539686203
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Lantern_A/Lantern_A/Lantern_A",
+                  "name": "Lantern_A",
+                  "path": "Root/Lantern_A/Lantern_A/Lantern_A",
+                  "protocolEntityId": "entity_59492078802960700",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Lantern_A/Lantern_A",
+              "name": "Lantern_A",
+              "path": "Root/Lantern_A/Lantern_A",
+              "protocolEntityId": "entity_59492078802960699",
+              "transform": {
+                "position": [
+                  0.559473991394043,
+                  0.11028444766998291,
+                  -0.459353506565094
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Lantern_A/_materials/Material_0_003",
+                  "name": "Material_0_003",
+                  "path": "Root/Lantern_A/_materials/Material_0_003",
+                  "protocolEntityId": "entity_59492078802960702",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Lantern_A/_materials",
+              "name": "_materials",
+              "path": "Root/Lantern_A/_materials",
+              "protocolEntityId": "entity_59492078802960701",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Lantern_A",
+          "name": "Lantern_A",
+          "path": "Root/Lantern_A",
+          "protocolEntityId": "entity_59492078802960698",
+          "transform": {
+            "position": [
+              0.6194074153900146,
+              0.39471039175987244,
+              0.029160771518945694
+            ],
+            "rotation": [
+              -0.7071067094802856,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              0.18000000715255737,
+              0.18000000715255737,
+              0.18000000715255737
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Lantern_B/Lantern_B/Lantern_B",
+                  "name": "Lantern_B",
+                  "path": "Root/Lantern_B/Lantern_B/Lantern_B",
+                  "protocolEntityId": "entity_59492078802960705",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Lantern_B/Lantern_B",
+              "name": "Lantern_B",
+              "path": "Root/Lantern_B/Lantern_B",
+              "protocolEntityId": "entity_59492078802960704",
+              "transform": {
+                "position": [
+                  -0.4601064622402191,
+                  -0.013795480132102966,
+                  0.012152999639511108
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Lantern_B/_materials/Material_0_003",
+                  "name": "Material_0_003",
+                  "path": "Root/Lantern_B/_materials/Material_0_003",
+                  "protocolEntityId": "entity_59492078802960707",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Lantern_B/_materials",
+              "name": "_materials",
+              "path": "Root/Lantern_B/_materials",
+              "protocolEntityId": "entity_59492078802960706",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Lantern_B",
+          "name": "Lantern_B",
+          "path": "Root/Lantern_B",
+          "protocolEntityId": "entity_59492078802960703",
+          "transform": {
+            "position": [
+              0.7744436860084534,
+              0.3462510108947754,
+              0.1112755760550499
+            ],
+            "rotation": [
+              -0.24193055927753448,
+              0.6645313501358032,
+              0.6643017530441284,
+              0.24201418459415436
+            ],
+            "scale": [
+              0.18000000715255737,
+              0.18000000715255737,
+              0.18000000715255737
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Lantern_A_1/Lantern_A/Lantern_A",
+                  "name": "Lantern_A",
+                  "path": "Root/Lantern_A_1/Lantern_A/Lantern_A",
+                  "protocolEntityId": "entity_59492078802960710",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Lantern_A_1/Lantern_A",
+              "name": "Lantern_A",
+              "path": "Root/Lantern_A_1/Lantern_A",
+              "protocolEntityId": "entity_59492078802960709",
+              "transform": {
+                "position": [
+                  0.559473991394043,
+                  0.11028444766998291,
+                  -0.459353506565094
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Lantern_A_1/_materials/Material_0_003",
+                  "name": "Material_0_003",
+                  "path": "Root/Lantern_A_1/_materials/Material_0_003",
+                  "protocolEntityId": "entity_59492078802960712",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Lantern_A_1/_materials",
+              "name": "_materials",
+              "path": "Root/Lantern_A_1/_materials",
+              "protocolEntityId": "entity_59492078802960711",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Lantern_A_1",
+          "name": "Lantern_A_1",
+          "path": "Root/Lantern_A_1",
+          "protocolEntityId": "entity_59492078802960708",
+          "transform": {
+            "position": [
+              0.07397793233394623,
+              0.3872324526309967,
+              -0.09162256121635437
+            ],
+            "rotation": [
+              -0.7071067094802856,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              0.18000000715255737,
+              0.18000002205371857,
+              0.18000002205371857
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Lantern_B_1/Lantern_B/Lantern_B",
+                  "name": "Lantern_B",
+                  "path": "Root/Lantern_B_1/Lantern_B/Lantern_B",
+                  "protocolEntityId": "entity_59492078802960715",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Lantern_B_1/Lantern_B",
+              "name": "Lantern_B",
+              "path": "Root/Lantern_B_1/Lantern_B",
+              "protocolEntityId": "entity_59492078802960714",
+              "transform": {
+                "position": [
+                  -0.4601064622402191,
+                  -0.013795480132102966,
+                  0.012152999639511108
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Lantern_B_1/_materials/Material_0_003",
+                  "name": "Material_0_003",
+                  "path": "Root/Lantern_B_1/_materials/Material_0_003",
+                  "protocolEntityId": "entity_59492078802960717",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Lantern_B_1/_materials",
+              "name": "_materials",
+              "path": "Root/Lantern_B_1/_materials",
+              "protocolEntityId": "entity_59492078802960716",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Lantern_B_1",
+          "name": "Lantern_B_1",
+          "path": "Root/Lantern_B_1",
+          "protocolEntityId": "entity_59492078802960713",
+          "transform": {
+            "position": [
+              -0.34985074400901794,
+              0.222453311085701,
+              0.0158451609313488
+            ],
+            "rotation": [
+              -0.7071067094802856,
+              0,
+              0,
+              0.7071068286895752
+            ],
+            "scale": [
+              0.15000000596046448,
+              0.15000000596046448,
+              0.15000000596046448
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "id": "scene:myscene",
+      "name": "MyScene",
+      "rootCount": 16,
+      "sourcePath": "Sources/Scenes/MyScene.usda",
+      "warnings": [],
+      "runtimeSceneKey": "Scenes/MyScene"
+    }
+  ],
+  "schemaVersion": "0.1",
+  "scope": "bundle_scenes",
+  "source": "pack_editor_bundle",
+  "sourceTool": "export_bundle_scene_manifest",
+  "warnings": [],
+  "runtimeSceneRoot": "Sources"
+}
